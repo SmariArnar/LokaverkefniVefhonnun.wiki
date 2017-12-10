@@ -15,4 +15,5 @@
   * Vefsíðan var uppfærð.
 ## Greinargerð
 
-## Skráning heimilda
+## Heimildir
+W3schools. (1999). Vefforritun. Sótt af https://www.w3schools.com/
